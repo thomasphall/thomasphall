@@ -6,7 +6,7 @@ Staff OpenShift Solutions Architect at Red Hat · Houston, Texas
 
 I help teams move workloads from VMware to OpenShift and plan what happens after cutover. I write about VM availability, cluster maintenance and the cost of running AI in production.
 
-[Technical blog](https://thomasphall.github.io/) · [LinkedIn](https://www.linkedin.com/in/thomasphall) · [Blog source](https://github.com/thomasphall/thomasphall.github.io)
+[Technical blog](https://thomasphall.github.io/) · [LinkedIn](https://www.linkedin.com/in/thomasphall) · [X](https://x.com/thomasphall_pro) · [Blog source](https://github.com/thomasphall/thomasphall.github.io)
 
 ## Labs and tools
 
